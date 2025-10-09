@@ -10,7 +10,7 @@ const MainRoute = () => {
         <>
             <StateBar />
             <NavigationContainer>
-                {5 > 1 ? (
+                {5 < 1 ? (
                     <AuthStack />
                 ) : (
                     <ScreenTabs />

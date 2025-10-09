@@ -4,15 +4,15 @@ import Fontisto from '@expo/vector-icons/Fontisto';
 import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import React, { useState,useEffect } from 'react';
-import { Dimensions, Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import FontAwesome from '@expo/vector-icons/FontAwesome';
 import DateTimePicker from "@react-native-community/datetimepicker";
 import { Dropdown } from 'react-native-element-dropdown';
 import MapSection from './MapSectionCompo';
+import CardCompo from './common/CardCompo';
 
 
-const sizeS = Dimensions.get('window')
 
 export default function HomeCompo() {
   const [showLoactionpopup, setshowLoactionpopup] = useState(false)
@@ -75,26 +75,7 @@ export default function HomeCompo() {
             <View className='px-4 w-full'>
               {/* SliderImag */}
 
-              <View style={{ marginTop: 10, borderRadius: 10, width: sizeS.width - 30, height: 200 }}>
-                <ScrollView horizontal showsHorizontalScrollIndicator={true} pagingEnabled contentContainerStyle={{ height: 200 }}>
-                  <Image
-                    source={{
-                      uri: "https://www.love2laundry.com/blog/wp-content/uploads/2024/08/shutterstock_2390564881.jpg",
-                    }}
-                    style={styles.image} resizeMode="cover" />
-                  <Image
-                    source={{
-                      uri: "https://externlabs.com/blogs/wp-content/uploads/2022/01/laundry-app.png",
-                    }}
-                    style={styles.image} resizeMode="cover" />
-
-                  <Image
-                    source={{
-                      uri: "https://www.teamforsure.com/blog/wp-content/uploads/2022/12/On-demand-laundry-service-app-%E2%80%93-Start-up-Guide-to-Explore.png",
-                    }}
-                    style={styles.image} resizeMode="cover" />
-                </ScrollView>
-              </View>
+             <CardCompo/>
 
               {/* showpriceList */}
               <View className='flex-row items-center justify-between my-4 py-3 px-3 bg-accent rounded-sm'>
@@ -196,14 +177,5 @@ export default function HomeCompo() {
 }
 
 const styles = StyleSheet.create({
-  image: {
-    width: sizeS.width - 30,
-    height: 200,
-    resizeMode: "cover",
-    borderRadius: 5
-  },
-  SlectInput: {
-    borderWidth: 1,
-    backgroundColor: 'gray'
-  }
+
 });

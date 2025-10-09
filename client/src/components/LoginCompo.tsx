@@ -12,7 +12,7 @@ const LoginCompo = () => {
         <SafeAreaView className='flex-1'>
           <RepeatUi data={['LOGIN', 'PREESWALA']} />
 
-          <View className='bg-white flex-1'>
+          <View className='bg-white flex-1 rounded-t-[40px]'>
             <View className='flex-1 justify-center px-10'>
               <View className='flex-row items-center gap-3 border-b border-accent py-1 w-full'>
                 <Feather name="phone-call" size={22} color="black" />
